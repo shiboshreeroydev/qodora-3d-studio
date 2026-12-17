@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Qodora 3D Studio — a production-ready, browser-based 3D design editor for interactive web scenes. Build with an Agent prompt, refine by hand, export PNG, GLB, HTML, embed or React. Built by Shiboshree Roy / Qodora Software Solution Service." />
+  <meta name="theme-color" content="#14161d" />
+  <title>Qodora 3D Studio — Interactive 3D Design Editor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='32' y2='32'%3E%3Cstop offset='0' stop-color='%236d7cff'/%3E%3Cstop offset='1' stop-color='%23c084fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M16 3 27 9.5v13L16 29 5 22.5v-13z' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body data-mode="edit">
+  <div id="app">
+    <header id="topbar" aria-label="Editor toolbar"></header>
+    <aside id="left-panel" aria-label="Agent, objects and assets"></aside>
+    <main id="stage" aria-label="3D stage">
+      <div id="viewport-wrap"></div>
+      <div id="loading" role="status">
+        <div class="loading-card">
+          <div class="loading-spinner" aria-hidden="true"></div>
+          <p>Loading Qodora 3D Studio…</p>
+        </div>
+      </div>
+    </main>
+    <aside id="right-panel" aria-label="Inspector"></aside>
+    <nav id="mobile-bar" aria-label="Editor panels"></nav>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <noscript>
+    <div style="padding:24px;font-family:system-ui,sans-serif;color:#e8eaf2;background:#14161d">
+      Qodora 3D Studio needs JavaScript and WebGL. Please enable JavaScript to use the editor.
+    </div>
+  </noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
