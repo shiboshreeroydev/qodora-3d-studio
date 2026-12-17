@@ -13,6 +13,8 @@ such as Spline (no Spline code, assets, or branding are used).
 ![Three.js](https://img.shields.io/badge/Three.js-0.187-black.svg)
 ![Vite](https://img.shields.io/badge/Vite-8-646cff.svg)
 
+**Live demo:** https://qodora-3d-studio.netlify.app/
+
 ---
 
 ## Features
